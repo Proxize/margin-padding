@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+}
+nav{
+    width: 80%;
+    margin: 0 auto;
+    padding: 75px 0px;
+}
+.mirobid{
+    text-align: center  ;
+}
+.box{
+    background-color: red;
+    font-size: 64px;
+    font-weight: 700px;
+    color: white;
+    width: 558px;
+    height: 452px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .ota{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 90px;
+        margin-bottom: 80px;
+    }
+    .container{
+        width: 80%;
+        margin: 0 auto;
+    }
